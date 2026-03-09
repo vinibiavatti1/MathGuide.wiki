@@ -2,3 +2,4 @@
 - Numbers
   - [[Primary Number Sets]]
   - [[Complementary Number Sets]]
+  - [[Arithmetic Classifications]]
