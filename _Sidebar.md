@@ -1,5 +1,5 @@
 - [[Home]]
 - Numbers
-  - [[Primary Number Sets]]
+  - [[Number Systems]]
   - [[Complementary Number Sets]]
   - [[Arithmetic Classifications]]
