@@ -18,10 +18,10 @@ Integers extend the natural numbers by including negative numbers. They allow re
 
 ## Rational Numbers
 
-Rational numbers are numbers that can be expressed as a fraction of two integers, where the denominator is not zero: $a, b \in ℤ , b \neq 0$. This set includes integers, finite decimals, and repeating decimals.
+Rational numbers are numbers that can be expressed as a fraction of two integers, where the denominator is not zero. This set includes integers, finite decimals, and repeating decimals.
 
 ```math
-ℚ = \left\{\frac{1}{2},\frac{2}{5},\frac{8}{4},\dots}
+ℚ = \left\{\frac{1}{2}, \frac{-2}{3}, 2.25 \right\}
 ```
 
 ## Irrational Numbers
@@ -37,7 +37,7 @@ c
 Real numbers include all rational and irrational numbers. They represent every possible point on the continuous number line and are commonly used to measure quantities such as length, time, and temperature.
 
 ```math
-ℝ = \{\}
+ℝ = \{\sqrt{2}, \pi, e, -\sqrt{3}\}
 ```
 
 ## Complex Numbers
@@ -45,5 +45,5 @@ Real numbers include all rational and irrational numbers. They represent every p
 Complex numbers extend the real numbers by introducing the imaginary unit, which allows solutions to equations that have no real solutions. A complex number is composed of a real part and an imaginary part.
 
 ```math
-ℂ = \{\}
+ℂ = \{i,\}
 ```
