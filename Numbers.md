@@ -2,6 +2,8 @@ Numbers are the fundamental objects of mathematics. Over time, mathematicians in
 
 ## Fundamental Sets
 
+Fundamental Sets are...
+
 ```math
 ℕ \subset ℤ \subset ℚ \subset ℝ \subset ℂ
 ```
@@ -57,6 +59,8 @@ Irrational numbers are real numbers that cannot be expressed as a fraction of tw
 ```
 
 ### Imaginary Numbers
+
+Imaginary Numbers are...
 
 ```math
 ?
