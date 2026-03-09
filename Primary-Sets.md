@@ -1,5 +1,9 @@
 Primary sets are the primary building blocks of mathematics. They provide the foundation for arithmetic, algebra, and more advanced topics. The main hierarchy of sets is:
 
+```math
+ℕ \subset ℤ \subset ℚ \subset ℝ \subset ℂ
+```
+
 ## Natural Numbers (ℕ)
 
 Natural numbers are used for counting and ordering. They represent quantities of discrete objects and are the most basic numbers in mathematics. In this guide, we include zero as a natural number.
