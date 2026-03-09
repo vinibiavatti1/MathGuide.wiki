@@ -21,15 +21,7 @@ Integers extend the natural numbers by including negative numbers. They allow re
 Rational numbers are numbers that can be expressed as a fraction of two integers, where the denominator is not zero. This set includes integers, finite decimals, and repeating decimals.
 
 ```math
-ℚ = \{\}
-```
-
-## Real Numbers
-
-Real numbers include all rational and irrational numbers. They represent every possible point on the continuous number line and are commonly used to measure quantities such as length, time, and temperature.
-
-```math
-ℝ = \{\}
+ℚ = \left\{ \frac{a}{b} \vert a, b \in ℤ , b \neq 0 \right\}
 ```
 
 ## Irrational Numbers
@@ -38,6 +30,14 @@ Irrational numbers are real numbers that cannot be expressed as a fraction of tw
 
 ```math
 c
+```
+
+## Real Numbers
+
+Real numbers include all rational and irrational numbers. They represent every possible point on the continuous number line and are commonly used to measure quantities such as length, time, and temperature.
+
+```math
+ℝ = \{\}
 ```
 
 ## Complex Numbers
