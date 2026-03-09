@@ -7,3 +7,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer quis aliquet er
 $$
 \mathbb{N} = \{0, 1, 2, 3, \dots\}
 $$
+
+## Integers
