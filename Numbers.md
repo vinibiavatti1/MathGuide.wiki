@@ -1,4 +1,8 @@
-[INTRODUCTION]
+Numbers are the fundamental objects of mathematics. Over time, mathematicians introduced new types of numbers to solve problems that could not be represented using existing ones. Each new set of numbers extends the previous ones, allowing broader mathematical operations and representations. These number systems form a hierarchy where each set contains the previous one.
+
+```math
+ℕ \subset ℤ \subset ℚ \subset ℝ \subset ℂ
+```
 
 ## Natural Numbers (ℕ)
 
