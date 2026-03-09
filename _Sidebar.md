@@ -1,3 +1,6 @@
 - [[Home]]
 - [[Numbers]]
   - [[Natural]]
+- Numbers
+  - [[Primary Sets]]
+  - [[Complementary Sets]]
