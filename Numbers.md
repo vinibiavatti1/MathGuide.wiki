@@ -18,10 +18,10 @@ Integers extend the natural numbers by including negative numbers. They allow re
 
 ## Rational Numbers
 
-Rational numbers are numbers that can be expressed as a fraction of two integers, where the denominator is not zero. This set includes integers, finite decimals, and repeating decimals.
+Rational numbers are numbers that can be expressed as a fraction of two integers, where the denominator is not zero: $a, b \in ℤ , b \neq 0$. This set includes integers, finite decimals, and repeating decimals.
 
 ```math
-ℚ = \left\{ \frac{a}{b} \mid a, b \in ℤ , b \neq 0 \right\}
+ℚ = \left\{\frac{1}{2},\frac{2}{5},\frac{8}{4},\dots}
 ```
 
 ## Irrational Numbers
