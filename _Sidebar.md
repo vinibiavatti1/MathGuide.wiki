@@ -1,4 +1,4 @@
 - [[Home]]
 - Numbers
-  - [[Primary Sets]]
-  - [[Complementary Sets]]
+  - [[Primary Number Sets]]
+  - [[Complementary Number Sets]]
