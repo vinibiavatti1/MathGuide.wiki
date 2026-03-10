@@ -28,10 +28,8 @@ Multiplication represents repeated addition or scaling of a number. The result o
 2 \cdot 3 = 6
 ```
 
-In algebra, multiplication may also appear without a symbol:
-
 ```math
-ab
+ab = x
 ```
 
 ## Division
