@@ -1,3 +1,5 @@
+Arithmetic classifications are ways to group integers based on their properties. Instead of defining new number systems, they simply describe patterns that exist within the integers.
+
 ## Odd Numbers
 
 Odd numbers are integers that are not divisible by 2. When divided by 2, they leave a remainder of 1. Odd numbers alternate with even numbers along the number line and can be expressed in the general form $2k+1$, where $k$ is an integer.
