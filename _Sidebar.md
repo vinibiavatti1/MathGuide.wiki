@@ -3,3 +3,6 @@
   - [[Number Systems]]
   - [[Complementary Number Systems]]
   - [[Arithmetic Classifications]]
+- Operations
+  - [[Arithmetic Operators]]
+  - [[Power Operations]]
