@@ -14,8 +14,19 @@ Example:
 ```math
 \displaylines{
 2 + 3 \cdot 4 \\
-2 + (3 \cdot 4) \\ 
 2 + 12 \\
 14
+}
+```
+
+## Parentheses
+
+Parentheses can be used to override the normal precedence rules and force specific parts of an expression to be evaluated first.
+
+```math
+\displaylines{
+(2 + 3) \cdot 4 \\
+5 \cdot 4 \\ 
+20
 }
 ```
