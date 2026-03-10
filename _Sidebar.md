@@ -6,3 +6,4 @@
 - Operations
   - [[Arithmetic Operators]]
   - [[Power Operations]]
+  - [[Operator Precedence]]
