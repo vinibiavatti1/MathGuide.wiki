@@ -47,6 +47,6 @@ For multiplication and division, the sign of the result follows a simple rule:
 (+6) \div (+3) = +2 \\
 (-6) \div (-3) = +2 \\
 (+6) \div (-3) = -2 \\
-(-6) \div (+3) = -2 \\
+(-6) \div (+3) = -2
 }
 ```
