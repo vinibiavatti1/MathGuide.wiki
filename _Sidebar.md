@@ -8,3 +8,4 @@
   - [[Power Operations]]
   - [[Operator Precedence]]
   - [[Operator Properties]]
+  - [[Rules of Signs]]
