@@ -1,31 +1,5 @@
 Sign rules describe how **positive and negative numbers interact during arithmetic operations**. These rules determine the sign of the result when numbers with different signs are combined.
 
-## Addition and Subtraction
-
-For addition and subtraction, the result depends on both the signs and the magnitudes of the numbers.
-
-**Addition**:
-
-```math
-\displaylines{
-(+5) + (+3) = +8 \\
-(-5) + (-3) = -8 \\
-(+5) + (-3) = +2 \\
-(-5) + (+3) = -2
-}
-```
-
-**Subtraction**:
-
-```math
-\displaylines{
-(+5) - (+3) = +2 \\
-(-5) - (-3) = -2 \\
-(+5) - (-3) = +8 \\
-(-5) - (+3) = -8
-}
-```
-
 ## Multiplication and Division
 
 For multiplication and division, the sign of the result follows a simple rule:
@@ -52,5 +26,17 @@ For multiplication and division, the sign of the result follows a simple rule:
 (-6) \div (-3) = +2 \\
 (+6) \div (-3) = -2 \\
 (-6) \div (+3) = -2
+}
+```
+
+## Addition and Subtraction
+
+When adding or subtracting numbers, you can simplify by combining the joined signs:
+
+```math
+\displaylines{
+4 + (-3) \\
+4 - 3 \\
+1
 }
 ```
