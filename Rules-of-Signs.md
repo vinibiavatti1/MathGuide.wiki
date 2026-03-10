@@ -4,21 +4,25 @@ Sign rules describe how **positive and negative numbers interact during arithmet
 
 For addition and subtraction, the result depends on both the signs and the magnitudes of the numbers.
 
-**Same signs** - Add the numbers and keep the sign:
+**Addition**:
 
 ```math
 \displaylines{
 (+5) + (+3) = +8 \\
-(-5) + (-3) = -8
+(-5) + (-3) = -8 \\
+(+5) + (-3) = +2 \\
+(-5) + (+3) = -2
 }
 ```
 
-**Different signs** - Subtract the smaller value from the larger one and keep the sign of the larger number:
+**Subtraction**:
 
 ```math
 \displaylines{
-(+5) + (-3) = +2 \\
-(-5) + (+3) = -2
+(+5) - (+3) = +2 \\
+(-5) - (-3) = -2 \\
+(+5) - (-3) = +8 \\
+(-5) - (+3) = -8
 }
 ```
 
