@@ -7,3 +7,4 @@
   - [[Arithmetic Operators]]
   - [[Power Operations]]
   - [[Operator Precedence]]
+  - [[Operator Properties]]
