@@ -51,3 +51,17 @@ In algebra, multiplication may also appear without a symbol:
 ```math
 ab
 ```
+
+## Division
+
+Division represents the process of splitting a quantity into equal parts or determining how many times one number fits into another. The result of a division is called the **quotient**. Division is the inverse operation of **multiplication**. In elementary arithmetic, division may also be written using the division symbol $\div$, although this notation is rarely used in algebra and higher mathematics. In algebra, division is commonly written using a fraction bar.
+
+```math
+\frac{a}{b}
+```
+
+Example:
+
+```math
+\frac{6}{3} = 2
+```
