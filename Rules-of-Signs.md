@@ -11,10 +11,10 @@ For multiplication and division, the sign of the result follows a simple rule:
 
 ```math
 \displaylines{
-(+3) \cdot (+2) = +6 \\
-(-3) \cdot (-2) = +6 \\
-(+3) \cdot (-2) = -6 \\
-(-3) \cdot (+2) = -6
+3 \cdot 2 = 6 \\
+-3 \cdot (-2) = +6 \\
+3 \cdot (-2) = -6 \\
+-3 \cdot 2 = -6
 }
 ```
 
@@ -22,10 +22,10 @@ For multiplication and division, the sign of the result follows a simple rule:
 
 ```math
 \displaylines{
-(+6) \div (+3) = +2 \\
-(-6) \div (-3) = +2 \\
-(+6) \div (-3) = -2 \\
-(-6) \div (+3) = -2
+6 \div 3 = +2 \\
+-6 \div (-3) = +2 \\
+6 \div (-3) = -2 \\
+-6 \div 3 = -2
 }
 ```
 
