@@ -1,0 +1,25 @@
+Power operations describe mathematical operations related to repeated multiplication and its inverse. The two main power operations are **exponentiation** and **roots**.
+
+Exponentiation represents multiplying a number by itself multiple times, while roots represent the inverse process of determining which number, when raised to a certain power, produces a given value.
+
+## Exponentiation
+
+Exponentiation represents repeated multiplication of a number by itself. In an expression of the form $a^b$, the number $a$ is called the base and $b$ is called the exponent or power.
+
+```math
+2^3 = 2 \cdot 2 \cdot 2 = 8
+```
+
+## Roots
+
+Roots represent the **inverse operation of exponentiation**. They determine which number, when raised to a given power, results in a specific value. The most common root is the square root, represented by the radical symbol.
+
+```math
+\sqrt{9} = 3
+```
+
+Roots can also have different degrees, such as the cube root.
+
+```math
+\sqrt[3]{8} = 2
+```
