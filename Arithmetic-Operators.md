@@ -34,7 +34,7 @@ Example:
 
 ## Multiplication
 
-Multiplication represents repeated addition or scaling of a number. The result of a multiplication is called the product. In elementary arithmetic it is often written using the $\times$ symbol, but in algebra it is more common to use a dot or simply place variables next to each other.
+Multiplication represents repeated addition or scaling of a number. The result of a multiplication is called the **product**. In elementary arithmetic it is often written using the $\times$ symbol, but in algebra it is more common to use a dot or simply place variables next to each other.
 
 ```math
 a \cdot b
