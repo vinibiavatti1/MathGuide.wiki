@@ -35,8 +35,7 @@ When adding or subtracting numbers, you can simplify by combining the joined sig
 
 ```math
 \displaylines{
-4 + (-3) \\
-4 - 3 \\
-1
+4 + (-3) = 4 - 3 = 1 \\
+-4 + (-3) = -4 - 3 = -7
 }
 ```
