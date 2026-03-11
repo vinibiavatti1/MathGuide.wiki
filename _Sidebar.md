@@ -9,7 +9,6 @@
   - [[Operator Precedence]]
   - [[Operator Properties]]
   - [[Rules of Signs]]
-  - [[Fractions]]
 - Fractions
   - [[GCD & LCM]]
   - [[Fraction Operations]]
