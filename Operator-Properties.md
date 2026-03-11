@@ -5,10 +5,10 @@ Operator properties describe fundamental rules that determine how arithmetic ope
 The commutative property states that **changing the order of the operands does not change the result**. This property applies to **addition** and **multiplication**.
 
 ```math
-\displaylines{
-2 + 3 = 3 + 2 \\
-2 \cdot 3 = 3 \cdot 2
-}
+a + b = b + a 
+```
+```math
+a \cdot b = b \cdot a
 ```
 
 ## Associativity
@@ -16,10 +16,10 @@ The commutative property states that **changing the order of the operands does n
 The associative property states that **the way operands are grouped does not change the result** when performing repeated operations of the same type. This property also applies to **addition** and **multiplication**.
 
 ```math
-\displaylines{
-(2 + 3) + 4 = 2 + (3 + 4) \\
-(2 \cdot 3) \cdot 4 = 2 \cdot (3 \cdot 4)
-}
+(a + b) + c = a + (b + c)
+```
+```math
+(a \cdot b) \cdot c = a \cdot (b \cdot c)
 ```
 
 ## Distributivity
@@ -27,10 +27,10 @@ The associative property states that **the way operands are grouped does not cha
 The distributive property describes how **multiplication** distributes over **addition** or **subtraction**.
 
 ```math
-\displaylines{
-2(3 + 4) = 2 \cdot 3 + 2 \cdot 4 \\
+a(b + c) = a \cdot b + a \cdot c
+```
+```math
 2(x + 4) = 2x + 2 \cdot 4
-}
 ```
 
 ## Identity Elements
@@ -38,8 +38,8 @@ The distributive property describes how **multiplication** distributes over **ad
 An identity element is a value that **does not change a number when used in an operation**. For **addition**, the identity element is 0. For **multiplication**, the identity element is 1.
 
 ```math
-\displaylines{
-1 + 0 = 1 \\
-2 \cdot 1 = 2
-}
+a + 0 = a
+```
+```math
+a \cdot 1 = a
 ```
