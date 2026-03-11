@@ -18,7 +18,7 @@ Roots represent the **inverse operation of exponentiation**. They determine whic
 \sqrt{9} = 3 \qquad \sqrt[3]{8} = 2
 ```
 
-
+<br>
 Roots can also be expressed using fractional exponents. This relationship allows root expressions to be manipulated using the same exponent laws.
 
 ```math
