@@ -24,34 +24,6 @@ Roots can also be expressed using fractional exponents. This relationship allows
 \sqrt[n]{a}=a^{\frac{1}{n}}
 ```
 
-## Special Exponent Values
-
-Some exponent values produce special behaviors that follow directly from the rules of exponentiation.
-
-#### Exponent 1
-
-Any number raised to the power of one equals the number itself
-
-```math
-a^1 = a
-```
-
-#### Exponent 0
-
-Any non-zero number raised to the power of zero equals one
-
-```math
-a^0 = 1
-```
-
-#### Negative Exponents
-
-A negative exponent represents the reciprocal of the positive exponent
-
-```math
-a^{-n} = \frac{1}{a^n}
-```
-
 ## Exponent Laws
 
 Exponent laws describe how powers behave when multiplied, divided, or raised again to another power. These rules allow expressions with exponents to be simplified and manipulated algebraically.
@@ -94,4 +66,32 @@ A power applied to a fraction distributes to both the numerator and the denomina
 
 ```math
 \left( \frac{a}{b} \right)^n = \frac{a^n}{b^n}
+```
+
+## Special Exponent Values
+
+Some exponent values produce special behaviors that follow directly from the rules of exponentiation.
+
+#### Exponent 1
+
+Any number raised to the power of one equals the number itself
+
+```math
+a^1 = a
+```
+
+#### Exponent 0
+
+Any non-zero number raised to the power of zero equals one
+
+```math
+a^0 = 1
+```
+
+#### Negative Exponents
+
+A negative exponent represents the reciprocal of the positive exponent
+
+```math
+a^{-n} = \frac{1}{a^n}
 ```
