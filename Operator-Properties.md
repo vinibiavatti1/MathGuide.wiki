@@ -43,3 +43,14 @@ a + 0 = a
 ```math
 a \cdot 1 = a
 ```
+
+## Additive Inverse
+
+Multiplying a number by −1 produces its additive inverse, effectively changing its sign.
+
+```math
+a \cdot (-1) = -a
+```
+```math
+-a \cdot (-1) = a
+```
