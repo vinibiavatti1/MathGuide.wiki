@@ -41,6 +41,7 @@ If the denominators are different, follow these steps:
 ```math
 \frac{1}{4}+\frac{1}{6}
 ```
+<br>
 
 **Step 1**: Find the **Least Common Multiple (LCM)** of the denominators.
 
