@@ -7,7 +7,7 @@ For multiplication and division, the sign of the result follows a simple rule:
 - Same signs produce a positive result
 - Different signs produce a negative result
 
-**Multiplication**:
+#### Multiplication
 
 ```math
 3 \cdot 2 = 6
@@ -22,7 +22,7 @@ For multiplication and division, the sign of the result follows a simple rule:
 -3 \cdot (-2) = 6
 ```
 
-**Division**:
+#### Division
 
 ```math
 \frac{6}{3} = 2
