@@ -4,8 +4,8 @@ Fractions often require finding the **Greatest Common Divisor (GCD)** or **Least
 
 The **GCD** of two numbers is the **largest number that divides both numbers without leaving a remainder**. One way to find it is by listing the divisors of each number and selecting the largest one they have in common:
 
-- Divisors of 12: 1, 2, 3, 4, **6**, 12
-- Divisors of 18: 1, 2, 3, **6**, 9, 18
+- **Divisors of 12**: 1, 2, 3, 4, **6**, 12
+- **Divisors of 18**: 1, 2, 3, **6**, 9, 18
 
 ```math
 GCD(12,18) = 6
