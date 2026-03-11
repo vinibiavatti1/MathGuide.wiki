@@ -48,12 +48,14 @@ If the denominators are different, follow these steps:
 ```math
 LCM(4,6)=12
 ```
+<br>
 
 **Step 2**: Determine the **factor** for each denominator:
 
 ```math
 \frac{12}{4} = 3 \quad \frac{12}{6} = 2
 ```
+<br>
 
 **Step 3**: Multiply the **numerator and the denominator** by the **factor**:
 
@@ -63,6 +65,7 @@ LCM(4,6)=12
 ```math
 \frac{1}{6} = \frac{1 \cdot 2}{6 \cdot 2} = \frac{2}{12}
 ```
+<br>
 
 **Step 4**: Add the fractions:
 
