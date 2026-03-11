@@ -12,14 +12,6 @@ Fractions can often be simplified by dividing the numerator and denominator by t
 \frac{6}{8} \quad GCD(6,8)=2 \quad \frac{6 \div 2}{8 \div 2} = \frac{3}{4}
 ```
 
-## Addition and Subtraction (Equal Denominators)
-
-If the denominators are the same, simply **add or subtract the numerators** while keeping the denominator:
-
-```math
-\frac{3}{12} + \frac{2}{12} = \frac{5}{12}
-```
-
 ## Multiplication
 
 To multiply fractions, **multiply the numerators together and the denominators together**:
@@ -36,7 +28,13 @@ Dividing by a fraction is the same as **multiplying by its reciprocal**. The rec
 \frac{2}{3} \div \frac{3}{4} = \frac{2}{3} \cdot \frac{4}{3} = \frac{8}{9}
 ```
 
-## Addition and Subtraction (Different Denominators)
+## Addition and Subtraction
+
+If the denominators are the same, simply **add or subtract the numerators** while keeping the denominator:
+
+```math
+\frac{3}{12} + \frac{2}{12} = \frac{5}{12}
+```
 
 If the denominators are different, follow these steps:
 
