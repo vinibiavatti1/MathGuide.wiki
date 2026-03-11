@@ -10,23 +10,31 @@ For multiplication and division, the sign of the result follows a simple rule:
 **Multiplication**:
 
 ```math
-\displaylines{
-3 \cdot 2 = 6 \\
-3 \cdot (-2) = -6 \\
--3 \cdot 2 = -6 \\
+3 \cdot 2 = 6
+```
+```math
+3 \cdot (-2) = -6
+```
+```math
+-3 \cdot 2 = -6
+```
+```math
 -3 \cdot (-2) = 6
-}
 ```
 
 **Division**:
 
 ```math
-\displaylines{
-\frac{6}{3} = 2 \\
-\frac{6}{-3} = -2 \\
-\frac{-6}{3} = -2 \\
-\frac{-6}{-3} = 2 \\ 
-}
+\frac{6}{3} = 2
+```
+```math
+\frac{6}{-3} = -2
+```
+```math
+\frac{-6}{3} = -2
+```
+```math
+\frac{-6}{-3} = 2
 ```
 
 ## Addition and Subtraction
@@ -34,8 +42,8 @@ For multiplication and division, the sign of the result follows a simple rule:
 When adding or subtracting numbers, you can simplify by combining the joined signs:
 
 ```math
-\displaylines{
-4 + (-3) = 4 - 3 = 1 \\
+4 + (-3) = 4 - 3 = 1
+```
+```math
 -4 + (-3) = -4 - 3 = -7
-}
 ```
