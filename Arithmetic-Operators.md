@@ -26,7 +26,6 @@ Multiplication represents repeated addition or scaling of a number. The result o
 
 ```math
 2 \cdot 3 = 6 \qquad ab = x
-}
 ```
 
 ## Division
