@@ -10,6 +10,34 @@ Exponentiation represents repeated multiplication of a number by itself. In an e
 2^3 = 2 \cdot 2 \cdot 2 = 8
 ```
 
+### Special Exponent Values
+
+Some exponent values produce special behaviors that follow directly from the rules of exponentiation.
+
+**Exponent 1**
+
+Any number raised to the power of one equals the number itself: $a^1 = a$:
+
+```math
+2^1 = 2
+```
+
+**Exponent 0**
+
+Any non-zero number raised to the power of zero equals one: $a^0 = 1$
+
+```math
+2^0 = 1
+```
+
+**Negative Exponents**
+
+A negative exponent represents the reciprocal of the positive exponent: $a^{-n} = \frac{1}{a^n}$
+
+```math
+2^{-3} = \frac{1}{2^3} = \frac{1}{8}
+```
+
 ## Roots
 
 Roots represent the **inverse operation of exponentiation**. They determine which number, when raised to a given power, results in a specific value. The most common root is the square root, represented by the radical symbol. Roots can also have different degrees, such as the cube root.
