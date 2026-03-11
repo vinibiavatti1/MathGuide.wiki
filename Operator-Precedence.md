@@ -9,8 +9,6 @@ Operations at the same level of precedence are **evaluated from left to right** 
 3. Multiplication and Division
 4. Addition and Subtraction
 
-Example:
-
 ```math
 2 + 3 \cdot 4 = 2 + 12 = 14
 ```
