@@ -56,3 +56,11 @@ Fractional exponents represent roots
 ```math
 a^{\frac{1}{n}}=\sqrt[n]{a}
 ```
+
+## Exponent Laws
+
+Exponent laws describe how powers behave when multiplied, divided, or raised again to another power. These rules allow expressions with exponents to be simplified and manipulated algebraically.
+
+**Product of Powers**
+
+When multiplying powers that have the same base, the exponents are added.
