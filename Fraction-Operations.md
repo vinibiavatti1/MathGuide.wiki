@@ -39,7 +39,7 @@ If the denominators are the same, simply **add or subtract the numerators** whil
 If the denominators are different, follow these steps:
 
 ```math
-\frac{1}{4}+\frac{1}{6}
+\frac{1}{4}+\frac{1}{6}=\frac{?}{?}
 ```
 <br>
 
