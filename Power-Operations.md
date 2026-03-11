@@ -15,10 +15,7 @@ Exponentiation represents repeated multiplication of a number by itself. In an e
 Roots represent the **inverse operation of exponentiation**. They determine which number, when raised to a given power, results in a specific value. The most common root is the square root, represented by the radical symbol. Roots can also have different degrees, such as the cube root.
 
 ```math
-\displaylines{
-\sqrt{9} = 3 \\
-\sqrt[3]{8} = 2
-}
+\sqrt{9} = 3 \qquad \sqrt[3]{8} = 2
 ```
 
 ## Special Exponent Values
