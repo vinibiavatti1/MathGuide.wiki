@@ -12,3 +12,4 @@
 - Fractions
   - [[GCD & LCM]]
   - [[Fraction Operations]]
+  - [[Integers as Fractions]]
