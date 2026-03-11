@@ -18,6 +18,12 @@ Roots represent the **inverse operation of exponentiation**. They determine whic
 \sqrt{9} = 3 \qquad \sqrt[3]{8} = 2
 ```
 
+Roots can also be expressed using fractional exponents. This relationship allows root expressions to be manipulated using the same exponent laws.
+
+```math
+\sqrt[n]{a}=a^{\frac{1}{n}}
+```
+
 ## Special Exponent Values
 
 Some exponent values produce special behaviors that follow directly from the rules of exponentiation.
@@ -44,14 +50,6 @@ A negative exponent represents the reciprocal of the positive exponent
 
 ```math
 a^{-n} = \frac{1}{a^n}
-```
-
-#### Fractional Exponents
-
-Fractional exponents represent roots
-
-```math
-a^{\frac{1}{n}}=\sqrt[n]{a}
 ```
 
 ## Exponent Laws
@@ -96,32 +94,4 @@ A power applied to a fraction distributes to both the numerator and the denomina
 
 ```math
 \left( \frac{a}{b} \right)^n = \frac{a^n}{b^n}
-```
-
-## Root Properties
-
-Roots follow several properties that are directly related to exponent laws.
-
-#### Product Rule
-
-The root of a product equals the product of the roots.
-
-```math
-\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b}
-```
-
-#### Quotient Rule
-
-The root of a fraction equals the root of the numerator divided by the root of the denominator.
-
-```math
-\sqrt[n]{\frac{a}{b}} = \frac{\sqrt[n]{a}}{\sqrt[n]{b}}
-```
-
-#### Root of a Power
-
-A root can cancel part of a power.
-
-```math
-\sqrt[n]{a^m} = a^{\frac{m}{n}}
 ```
