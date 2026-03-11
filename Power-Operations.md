@@ -100,3 +100,31 @@ A power applied to a fraction distributes to both the numerator and the denomina
 ```math
 \left( \frac{a}{b} \right)^n = \frac{a^n}{b^n}
 ```
+
+## Root Properties
+
+Roots follow several properties that are directly related to exponent laws.
+
+#### Product Rule
+
+The root of a product equals the product of the roots.
+
+```math
+\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b}
+```
+
+#### Quotient Rule
+
+The root of a fraction equals the root of the numerator divided by the root of the denominator.
+
+```math
+\sqrt[n]{\frac{a}{b}} = \frac{\sqrt[n]{a}}{\sqrt[n]{b}}
+```
+
+#### Root of a Power
+
+A root can cancel part of a power.
+
+```math
+\sqrt[n]{a^m} = a^{\frac{m}{n}}
+```
