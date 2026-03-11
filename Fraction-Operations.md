@@ -9,7 +9,7 @@ Fractions are numbers expressed as a **numerator over a denominator**. They repr
 Fractions can often be simplified by dividing the numerator and denominator by their **Greatest Common Divisor (GCD)**:
 
 ```math
-\frac{6}{8} \quad GCD(6,8)=2 \quad \frac{6 \div 2}{8 \div 2} = \frac{3}{4}
+\frac{6}{8} \qquad GCD(6,8)=2 \qquad \frac{6 \div 2}{8 \div 2} = \frac{3}{4}
 ```
 
 ## Multiplication
@@ -53,17 +53,14 @@ LCM(4,6)=12
 **Step 2**: Determine the **factor** for each denominator:
 
 ```math
-\frac{12}{4} = 3 \quad \frac{12}{6} = 2
+\frac{12}{4} = 3 \qquad \frac{12}{6} = 2
 ```
 <br>
 
 **Step 3**: Multiply the **numerator and the denominator** by the **factor**:
 
 ```math
-\frac{1}{4} = \frac{1 \cdot 3}{4 \cdot 3} = \frac{3}{12}
-```
-```math
-\frac{1}{6} = \frac{1 \cdot 2}{6 \cdot 2} = \frac{2}{12}
+\frac{1}{4} = \frac{1 \cdot 3}{4 \cdot 3} = \frac{3}{12} \qquad \frac{1}{6} = \frac{1 \cdot 2}{6 \cdot 2} = \frac{2}{12}
 ```
 <br>
 
