@@ -6,22 +6,30 @@ Fractions are numbers expressed as a **numerator over a denominator**. They are 
 
 ## Greatest Common Divisor (GCD)
 
+The GCD of two numbers is the largest number that divides both numbers without remainder. It can be found by...
+
+- Divisors of 12: 1, 2, 3, 4, **6**, 12
+- Divisors of 18: 1, 2, 3, **6**, 9, 18
+
+```math
+GCD(12,18) = 6
+```
 
 ## Least Common Multiple (LCM)
 
 The LCM of two numbers is the smallest number divisible by both numbers.
 
 ```math
-LCM(a,b) = \frac{a \cdot b}{GCD(a,b)} \quad \frac{a \cdot b}{0}
+LCM(a,b) = \frac{a \cdot b}{GCD(a,b)}
 ```
 
-## Simplifying Fractions
+For example:
 
-Fractions can often be simplified by dividing the numerator and denominator by their **Greatest Common Divisor (GCD)**:
+```math
+\frac{}{}
+```
 
-- Divisors of 12: 1, 2, 3, 4, **6**, 12
-- Divisors of 18: 1, 2, 3, **6**, 9, 18
-- GCD = 6
+Fractions can often be **simplified** by dividing the numerator and denominator by their **GCD**:
 
 ```math
 \frac{12}{18} = \frac{12 / 6}{18 / 6} = \frac{2}{3}
