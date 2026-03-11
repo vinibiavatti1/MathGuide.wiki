@@ -3,3 +3,11 @@ Fractions are numbers expressed as a **numerator over a denominator**. They are 
 ```math
 \frac{a}{b}, \quad b \neq 0
 ```
+
+## Simplifying Fractions
+
+Fractions can often be simplified by dividing the numerator and denominator by their **greatest common divisor (GCD)**:
+
+```math
+\frac{6}{8} = \frac{3}{4}
+```
