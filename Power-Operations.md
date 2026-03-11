@@ -25,7 +25,7 @@ Roots represent the **inverse operation of exponentiation**. They determine whic
 
 Some exponent values produce special behaviors that follow directly from the rules of exponentiation.
 
-**Exponent 1**
+#### Exponent 1
 
 Any number raised to the power of one equals the number itself
 
@@ -33,7 +33,7 @@ Any number raised to the power of one equals the number itself
 a^1 = a
 ```
 
-**Exponent 0**
+#### Exponent 0
 
 Any non-zero number raised to the power of zero equals one
 
@@ -41,7 +41,7 @@ Any non-zero number raised to the power of zero equals one
 a^0 = 1
 ```
 
-**Negative Exponents**
+#### Negative Exponents
 
 A negative exponent represents the reciprocal of the positive exponent
 
@@ -49,7 +49,7 @@ A negative exponent represents the reciprocal of the positive exponent
 a^{-n} = \frac{1}{a^n}
 ```
 
-**Fractional Exponents**
+#### Fractional Exponents
 
 Fractional exponents represent roots
 
@@ -61,6 +61,42 @@ a^{\frac{1}{n}}=\sqrt[n]{a}
 
 Exponent laws describe how powers behave when multiplied, divided, or raised again to another power. These rules allow expressions with exponents to be simplified and manipulated algebraically.
 
-**Product of Powers**
+#### Product of Powers
 
 When multiplying powers that have the same base, the exponents are added.
+
+```math
+a^m \cdot a^n = a^{m+n}
+```
+
+### Quotient of Powers
+
+When dividing powers with the same base, the exponents are subtracted.
+
+```math
+\frac{a^m}{a^n} = a^{m-n}
+```
+
+### Power of a Power
+
+When raising a power to another power, the exponents are multiplied.
+
+```math
+(a^m)^n = a^{m \cdot n}
+```
+
+### Power of a Product
+
+A power applied to a product distributes to each factor.
+
+```math
+(ab)^n = a^n \cdot b^n
+```
+
+### Power of a Quotient
+
+A power applied to a fraction distributes to both the numerator and the denominator.
+
+```math
+\left( \frac{a}{b} \right)^n = \frac{a^n}{b^n}
+```
