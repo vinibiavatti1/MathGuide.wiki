@@ -9,4 +9,4 @@
   - [[Operator Precedence]]
   - [[Operator Properties]]
   - [[Rules of Signs]]
-  - [[Fraction Operations]]
+  - [[Fractions]]
