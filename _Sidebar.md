@@ -67,13 +67,13 @@
     - [[Parentheses and Grouping Symbols]]
     - [[Evaluating Expressions]]
 - Fractions
+  - Supporting Concepts
+    - [[Greatest Common Divisor (GCD)]]
+    - [[Least Common Multiple (LCM)]]
   - Fraction Fundamentals
     - [[Fractions and Division]]
     - [[Integers as Fractions]]
     - [[Simplifying Fractions]]
-  - Supporting Concepts
-    - [[Greatest Common Divisor (GCD)]]
-    - [[Least Common Multiple (LCM)]]
   - Fraction Operations
     - [[Fraction Addition]]
     - [[Fraction Subtraction]]
