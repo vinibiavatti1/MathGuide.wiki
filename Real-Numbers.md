@@ -16,7 +16,7 @@ $$
 - **Complete**: there are no gaps on the number line, every point corresponds to a real number;
 - **Dense**: between any two real numbers there is always another real number;
 - **Closed under addition, subtraction, multiplication and division**: operating two real numbers always produces a real number (except division by zero);
-- **Every rational and irrational number is a real number**: $ℚ \subseteq ℝ$ and $ℝ \setminus ℚ \subseteq ℝ$.
+- **Every rational and irrational number is a real number**: $ℚ \subset ℝ$ and $ℝ \setminus ℚ \subset ℝ$.
 
 #### Examples
 Integers, fractions, square roots and mathematical constants are all real numbers.
