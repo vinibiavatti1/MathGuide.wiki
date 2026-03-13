@@ -13,7 +13,7 @@ $$
 Natural numbers are represented by the symbol ℕ. To express that a number belongs to this set, the set membership notation is used.
 
 $$
-n \in ℕ
+x \in ℕ
 $$
 
 #### Properties
