@@ -18,10 +18,10 @@ $$
 
 #### Properties
 
-- Infinite: there is no largest natural number;
-- Discrete: there is no natural number between two consecutive natural numbers, such as 1 and 2;
-- Closed under addition and multiplication: adding or multiplying two natural numbers always produces a natural number;
-- Not closed under subtraction or division: $2 − 5$ and $1 \div 3$ do not produce natural numbers.
+- **Infinite**: there is no largest natural number;
+- **Discrete**: there is no natural number between two consecutive natural numbers, such as 1 and 2;
+- **Closed under addition and multiplication**: adding or multiplying two natural numbers always produces a natural number;
+- **Not closed under subtraction or division**: $2 − 5$ and $1 \div 3$ do not produce natural numbers.
 
 #### Examples
 
