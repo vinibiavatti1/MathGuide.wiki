@@ -37,6 +37,8 @@
     - [[Prime Numbers]]
     - [[Composite Numbers]]
     - [[Perfect Numbers]]
+    - [[Perfect Squares]]
+    - [[Perfect Cubes]]
 - Operations
   - Arithmetic Operations
     - [[Addition]]
