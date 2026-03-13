@@ -2,14 +2,14 @@
 Irrational numbers are numbers that cannot be expressed as a fraction of two integers. Their decimal representation is non-terminating and non-repeating.
 
 $$
-x \notin ℚ
+ℝ \setminus ℚ = \left\lbrace x \mid x \in ℝ,\ x \notin ℚ \right\rbrace
 $$
 
 #### Notation
-Irrational numbers do not have a dedicated symbol. They are typically represented as the complement of ℚ within ℝ.
+Irrational numbers do not have a dedicated symbol. To express that a number belongs to this set, the membership notation is used.
 
 $$
-ℝ \setminus ℚ
+x \notin ℚ
 $$
 
 #### Properties
