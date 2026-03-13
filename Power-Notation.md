@@ -6,11 +6,13 @@ $$
 a^n = \underbrace{a \cdot a \cdot a \cdots a}_{n \text{ times}}, \quad n \in ℕ
 $$
 
-#### Properties
+#### Terminology
 
 - **Base**: the number being multiplied by itself;
 - **Exponent**: the number of times the base is multiplied by itself;
-- **Result**: the value obtained is called the power or the result of exponentiation.
+- **Power**: the value obtained from the operation;
+- **Square**: the result of raising a number to the power of 2, $a^2$;
+- **Cube**: the result of raising a number to the power of 3, $a^3$.
 
 #### Examples
 
