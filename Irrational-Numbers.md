@@ -16,7 +16,7 @@ $$
 - **Non-terminating and non-repeating**: their decimal expansion goes on forever without a repeating pattern;
 - **Cannot be expressed as a fraction**: there are no integers $p$ and $q$ such that $x = \frac{p}{q}$;
 - **Dense**: between any two real numbers there is always an irrational number;
-- **Irrational numbers are real numbers**: $ℝ \setminus ℚ \subseteq ℝ$.
+- **Irrational numbers are real numbers**: $ℝ \setminus ℚ \subset ℝ$.
 
 #### Examples
 The most well-known irrational numbers are square roots of non-perfect squares and mathematical constants.
