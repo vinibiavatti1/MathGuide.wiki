@@ -17,7 +17,7 @@ $$
 #### Properties
 - **Complete number system**: every number introduced so far is a complex number;
 - **Closed under addition, subtraction, multiplication and division**: operating two complex numbers always produces a complex number (except division by zero);
-- **Every real number is a complex number**: $ℝ \subseteq ℂ$;
+- **Every real number is a complex number**: $ℝ \subset ℂ$;
 - **Every imaginary number is a complex number**: $i \in ℂ$.
 
 #### Examples
