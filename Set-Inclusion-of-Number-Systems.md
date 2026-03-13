@@ -2,7 +2,7 @@
 The number systems introduced so far are not isolated, Each one extends the previous, forming a hierarchy of nested sets where every number in a smaller set also belongs to all larger sets.
 
 $$
-ℕ \subseteq ℤ \subseteq ℚ \subseteq ℝ \subseteq ℂ
+ℕ \subset ℤ \subset ℚ \subset ℝ \subset ℂ
 $$
 
 #### Properties
