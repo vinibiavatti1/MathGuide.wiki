@@ -52,6 +52,18 @@
     - [[Simplifying Radicals]]
     - [[Radical Operations]]
     - [[Rationalizing Denominators]]
+- Expressions
+  - Expression Structure
+    - [[Terms]]
+    - [[Coefficients]]
+    - [[Constants]]
+    - [[Variables]]
+  - Expression Rules
+    - [[Operator Precedence]]
+    - [[Rules of Signs]]
+    - [[Absolute Value]]
+    - [[Parentheses and Grouping Symbols]]
+    - [[Evaluating Expressions]]
 - Fractions
   - Fraction Fundamentals
     - [[Fractions and Division]]
@@ -65,18 +77,6 @@
     - [[Fraction Subtraction]]
     - [[Fraction Multiplication]]
     - [[Fraction Division]]
-- Expressions
-  - Expression Structure
-    - [[Terms]]
-    - [[Coefficients]]
-    - [[Constants]]
-    - [[Variables]]
-  - Expression Rules
-    - [[Operator Precedence]]
-    - [[Rules of Signs]]
-    - [[Absolute Value]]
-    - [[Parentheses and Grouping Symbols]]
-    - [[Evaluating Expressions]]
 - Ratios and Percentages
   - Ratios
     - [[Ratio Notation]]
