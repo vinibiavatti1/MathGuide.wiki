@@ -19,7 +19,7 @@ $$
 - **Discrete**: there is no integer between two consecutive integers, such as 1 and 2;
 - **Closed under addition, subtraction and multiplication**: operating two integers always produces an integer;
 - **Not closed under division**: $1 \div 3$ does not produce an integer;
-- **Every natural number is an integer**: ℕ is a subset of ℤ.
+- **Every natural number is an integer**: $ℕ \subset ℤ$.
 
 #### Examples
 A debt of -200, a temperature of -5°C, or a count of 42 items are all represented by integers.
