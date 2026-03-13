@@ -3,7 +3,7 @@
 The **Greatest Common Divisor (GCD)** of two integers is the largest positive integer that divides both numbers without leaving a remainder.
 
 $$
-\gcd(a, b) = \max\{d \in ℕ \mid d \mid a \text{ and } d \mid b\}
+\gcd(a, b) = \max\\{d \in ℕ \mid d \mid a \text{ and } d \mid b\\}
 $$
 
 #### Finding the GCD
@@ -11,7 +11,7 @@ $$
 List all divisors of each number and identify the largest one they have in common.
 
 $$
-\gcd(12, 18): \quad \text{divisors of } 12 = \{1, 2, 3, 4, 6, 12\}, \quad \text{divisors of } 18 = \{1, 2, 3, 6, 9, 18\}
+\gcd(12, 18): \quad \text{divisors of } 12 = \\{1, 2, 3, 4, 6, 12\\}, \quad \text{divisors of } 18 = \\{1, 2, 3, 6, 9, 18\\}
 $$
 
 $$
