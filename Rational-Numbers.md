@@ -17,7 +17,7 @@ $$
 #### Properties
 - **Closed under addition, subtraction, multiplication and division**: operating two rational numbers always produces a rational number (except division by zero);
 - **Dense**: between any two rational numbers there is always another rational number;
-- **Every integer is a rational number**: any integer $n$ can be written as $\frac{n}{1}$, so $ℤ \subseteq ℚ$.
+- **Every integer is a rational number**: any integer $n$ can be written as $\frac{n}{1}$, so $ℤ \subset ℚ$.
 
 #### Examples
 A half, a quarter, and a repeating decimal are all rational numbers.
