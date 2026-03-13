@@ -2,7 +2,7 @@
 Rational numbers extend the integers by including all numbers that can be expressed as a fraction of two integers, where the denominator is not zero.
 
 $$
-\mathbb{Q} = \left\\{ \frac{p}{q} \mid p \in \mathbb{Z}, q \in \mathbb{Z}, q \neq 0 \right\\}
+ℚ = \left\\{ \frac{p}{q} \mid p \in ℤ, q \in ℤ, q \neq 0 \right\\}
 $$
 
 > The symbol ℚ comes from the word *quotient*.
