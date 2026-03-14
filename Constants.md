@@ -6,6 +6,10 @@ $$
 4x^2 - 3x + \underline{7}
 $$
 
+#### Properties
+ 
+- **Convention**: letters from the beginning of the alphabet ($a$, $b$, $c$) are typically used to represent symbolic constants.
+
 #### Types of Constants
 
 - **Numeric constants**: explicit numbers in an expression, such as $7$, $-3$, or $\frac{1}{2}$;
