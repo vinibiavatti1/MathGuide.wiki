@@ -8,7 +8,10 @@ $$
 
 #### Terminology
 
-- **Monomial**: an expression consisting of a single term;
+- **Monomial**: an expression consisting of a single term, such as $3x^2$;
+- **Binomial**: an expression consisting of two terms, such as $x + 5$;
+- **Trinomial**: an expression consisting of three terms, such as $x^2 + 3x + 2$;
+- **Polynomial**: a general expression consisting of one or more terms;
 - **Like terms**: terms that have the same variables raised to the same exponents. Only like terms can be added or subtracted;
 - **Unlike terms**: terms that differ in their variables or exponents. They cannot be combined.
 
