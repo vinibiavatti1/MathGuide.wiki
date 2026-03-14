@@ -1,6 +1,6 @@
 Welcome to the MathGuide wiki!
 
-- [[Backup]]
+- [[Home]]
 - Reference
   - Mathematical Symbols and Notation
     - [[Common Mathematical Symbols]]
@@ -38,6 +38,8 @@ Welcome to the MathGuide wiki!
     - [[Prime Numbers]]
     - [[Composite Numbers]]
     - [[Perfect Numbers]]
+    - [[Perfect Squares]]
+    - [[Perfect Cubes]]
 - Operations
   - Arithmetic Operations
     - [[Addition]]
@@ -53,12 +55,6 @@ Welcome to the MathGuide wiki!
     - [[Simplifying Radicals]]
     - [[Radical Operations]]
     - [[Rationalizing Denominators]]
-  - Operation Properties
-    - [[Commutativity]]
-    - [[Associativity]]
-    - [[Distributivity]]
-    - [[Identity Elements]]
-    - [[Inverse Elements]]
 - Expressions
   - Expression Structure
     - [[Terms]]
@@ -72,13 +68,13 @@ Welcome to the MathGuide wiki!
     - [[Parentheses and Grouping Symbols]]
     - [[Evaluating Expressions]]
 - Fractions
+  - Supporting Concepts
+    - [[Greatest Common Divisor (GCD)]]
+    - [[Least Common Multiple (LCM)]]
   - Fraction Fundamentals
     - [[Fractions and Division]]
     - [[Integers as Fractions]]
     - [[Simplifying Fractions]]
-  - Supporting Concepts
-    - [[Greatest Common Divisor (GCD)]]
-    - [[Least Common Multiple (LCM)]]
   - Fraction Operations
     - [[Fraction Addition]]
     - [[Fraction Subtraction]]
