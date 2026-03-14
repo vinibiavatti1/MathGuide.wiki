@@ -28,5 +28,5 @@ $$
 #### Examples
 
 $$
-\frac{2}{3} \cdot \frac{3}{4} = \frac{1}{2}, \quad \frac{5}{6} \cdot \frac{3}{10} = \frac{1}{4}
+\frac{2}{3} \cdot \frac{3}{4} = \frac{6}{12} = \frac{1}{2}, \quad \frac{5}{6} \cdot \frac{3}{10} = \frac{1}{4}
 $$
