@@ -8,7 +8,7 @@ $$
 
 #### Properties
  
-- **Convention**: letters from the beginning of the alphabet ($a$, $b$, $c$) are typically used to represent symbolic constants.
+- **Convention**: when a constant is not a specific number, letters from the beginning of the alphabet ($a$, $b$, $c$) are typically used to represent it. For example, in $ax + b$, both $a$ and $b$ are symbolic constants whose exact values are unspecified.
 
 #### Types of Constants
 
