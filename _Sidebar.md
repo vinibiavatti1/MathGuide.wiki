@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Backup]]
 - Reference
   - Mathematical Symbols and Notation
     - [[Common Mathematical Symbols]]
