@@ -1,6 +1,6 @@
 #### Definition
 
-Fraction addition combines two or more fractions into a single fraction. When the denominators are the same, the numerators are added directly. When the denominators differ, all fractions must first be rewritten using the least common denominator (LCD), which is the LCM of all denominators.
+Fraction addition combines two or more fractions into a single fraction. When the denominators are the same, the numerators are added directly. When the denominators differ, all fractions must first be rewritten using the **Least Common Denominator (LCD)**, which is the LCM of all denominators.
 
 #### Same Denominator
 
