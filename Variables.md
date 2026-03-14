@@ -14,7 +14,7 @@ $$
 
 #### Properties
 
-- **Convention**: letters from the end of the alphabet ($x$, $y$, $z$) are typically used for variables, while letters from the beginning ($a$, $b$, $c$) are typically used for constants;
+- **Convention**: letters from the end of the alphabet ($x$, $y$, $z$) are typically used for variables;
 - **Scope**: the meaning of a variable depends on the context in which it is defined.
 
 #### Examples
