@@ -3,7 +3,7 @@
 A term is a single mathematical unit in an expression. It can be a number, a variable, or a product of numbers and variables. Terms are separated from each other by **addition** or **subtraction** signs.
 
 $$
-3x^2, \quad -5y, \quad 7, \quad xy
+4x^2, \quad -3x, \quad 7
 $$
 
 #### Terminology
