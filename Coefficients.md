@@ -3,7 +3,7 @@
 A coefficient is the numerical factor of a term. It is the number that multiplies the variable or variables in a term.
 
 $$
-\underbrace{3}\_{\text{coefficient}}x^2, \quad \underbrace{-5}\_{\text{coefficient}}y, \quad \underbrace{1}\_{\text{coefficient}}x
+\underline{4}x^2 - \underline{5}y + \underline{1}x
 $$
 
 #### Properties
