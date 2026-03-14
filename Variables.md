@@ -3,7 +3,7 @@
 A variable is a symbol, typically a letter, that represents an unknown or changing value in an expression or equation. Unlike constants, the value of a variable can vary depending on the context.
 
 $$
-4x^2 - 3x + 7
+4\underline{x}^2 - 3\underline{x} + 7
 $$
 
 #### Terminology
