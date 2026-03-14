@@ -3,7 +3,7 @@
 A constant is a fixed value that does not change. Unlike variables, constants represent a specific number and remain the same throughout an expression or equation.
 
 $$
-4x^2 - 3x + \underbrace{7}_{\text{constant}}
+4x^2 - 3x + \underline{7}
 $$
 
 #### Types of Constants
