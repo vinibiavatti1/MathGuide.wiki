@@ -3,5 +3,5 @@
 When **cross-multiplication** is applied to solve for an unknown variable using three known values, this technique is traditionally known as the **Rule of Three**:
 
 $$
-x = \frac{b \cdot c}{d} \quad \text{for} \quad \frac{x}{b} = \frac{c}{d}
+\frac{x}{b} = \frac{c}{d} = (x \mul d) = (b*6) = \frac{b \cdot c}{d} \quad \text{for} \quad \frac{x}{b} = \frac{c}{d}
 $$
