@@ -49,20 +49,20 @@ $$
 
 #### Examples
 
-Factoring out the GCF ($6x^3 - 9x^2$):
+Factoring out the GCF $6x^3 - 9x^2$:
 
 $$
 3x^2 \cdot (2x) - 3x^2 \cdot (3) = 3x^2 \cdot (2x - 3)
 $$
 
-Factoring a Difference of Squares ($x^2 - 25$):
+Factoring a Difference of Squares $x^2 - 25$:
 
 $$
 x^2 - 5^2 = (x + 5) \cdot (x - 5)
 $$
 
-Factoring a Quadratic Trinomial ($x^2 + 5x + 6$):
-*Looking for two numbers that multiply to $6$ and add up to $5$: numbers are $2$ and $3$.*
+Factoring a Quadratic Trinomial $x^2 + 5x + 6$:
+> Looking for two numbers that multiply to $6$ and add up to $5$: numbers are $2$ and $3$.
 
 $$
 x^2 + 5x + 6 = (x + 2) \cdot (x + 3)
