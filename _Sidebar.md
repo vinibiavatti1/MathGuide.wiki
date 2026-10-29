@@ -84,6 +84,7 @@
     - [[Equivalent Ratios]]
   - Solving Proportions
     - [[Cross Multiplication]]
+    - [[Rule of Three]]
   - Percentages
     - [[Percentage Concept]]
     - [[Percentage Calculations]]
