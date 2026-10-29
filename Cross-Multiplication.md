@@ -1,5 +1,13 @@
 #### Definition
 
+A proportion is a mathematical statement asserting that two ratios or fractions are equal. Solving a proportion means finding the value of an unknown variable that satisfies this equivalence.
+
+$$
+\frac{x}{b} = \frac{c}{d}
+$$
+
+#### Cross-Multiplication
+
 Cross-multiplication is an algebraic method of multiplying terms diagonally across an equality, taking the numerator of one fraction and multiplying it by the denominator of the other.
 
 $$
@@ -9,12 +17,6 @@ $$
 $$
 x = \frac{b \cdot c}{d} \quad \text{for} \quad \frac{x}{b} = \frac{c}{d}
 $$
-
-#### Terminology
-
-- **Extremes**: the outer terms of a proportion, $a$ and $d$;
-- **Means**: the inner terms of a proportion, $b$ and $c$;
-- **Unknown Term**: the variable whose value maintains the proportional equality $x$.
 
 #### Fraction Comparison
 
