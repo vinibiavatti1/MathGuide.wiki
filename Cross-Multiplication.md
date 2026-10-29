@@ -14,6 +14,14 @@ $$
 \frac{a}{b} = \frac{c}{d} \iff a \cdot d = b \cdot c
 $$
 
+#### Rule of Three
+
+When **cross-multiplication** is applied to solve for an unknown variable using three known values, this technique is traditionally known as the **Rule of Three**:
+
+$$
+x = \frac{b \cdot c}{d} \quad \text{for} \quad \frac{x}{b} = \frac{c}{d}
+$$
+
 #### Fraction Comparison
 
 Cross-multiplication can also determine which of two fractions is larger without finding a common denominator:
@@ -22,7 +30,19 @@ $$
 \frac{a}{b} > \frac{c}{d} \iff a \cdot d > b \cdot c, \quad b > 0, \quad d > 0
 $$
 
-#### Example
+#### Examples
+
+Solving for $x$ in $\frac{x}{6} = \frac{10}{15}$:
+
+$$
+15 \cdot x = 6 \cdot 10 \implies 15x = 60 \implies x = \frac{60}{15} = 4
+$$
+
+Solving for $x$ in $3 : 4 = 9 : x$:
+
+$$
+\frac{3}{4} = \frac{9}{x} \implies 3x = 36 \implies x = \frac{36}{3} = 12
+$$
 
 Comparing $\frac{3}{5}$ and $\frac{4}{7}$:
 
