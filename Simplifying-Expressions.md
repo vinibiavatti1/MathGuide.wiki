@@ -3,7 +3,7 @@
 Simplifying an algebraic expression means rewriting it in a more compact, efficient, and equivalent form without changing its underlying value. This is achieved by combining like terms, applying basic arithmetic operations, and enforcing the order of operations (PEMDAS/BODMAS).
 
 $$
-3x + 5x - 2 + 7 \ \implies \ 8x + 5
+3x + 5x - 2 + 7 \implies 8x + 5
 $$
 
 #### Key Concepts & Terminology
