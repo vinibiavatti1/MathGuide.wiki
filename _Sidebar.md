@@ -93,6 +93,7 @@
     - [[Simplifying Expressions]]
     - [[Expanding Expressions]]
     - [[Factoring]]
+    - [[Polynomials]]
   - Equations
     - [[Linear Equations]]
     - [[Equations with Fractions]]
