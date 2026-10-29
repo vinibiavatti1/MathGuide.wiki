@@ -8,11 +8,15 @@ $$
 
 #### Cross-Multiplication
 
-Cross-multiplication is an algebraic method of multiplying terms diagonally across an equality, taking the numerator of one fraction and multiplying it by the denominator of the other.
+**Cross-multiplication** is an algebraic method of multiplying terms diagonally across an equality, taking the numerator of one fraction and multiplying it by the denominator of the other.
 
 $$
 \frac{a}{b} = \frac{c}{d} \iff a \cdot d = b \cdot c
 $$
+
+#### Rule of Three
+
+When **cross-multiplication** is applied to solve for an unknown variable using three known values, this technique is traditionally known as the **Rule of Three**:
 
 $$
 x = \frac{b \cdot c}{d} \quad \text{for} \quad \frac{x}{b} = \frac{c}{d}
