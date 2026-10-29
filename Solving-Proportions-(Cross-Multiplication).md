@@ -1,43 +1,27 @@
 #### Definition
 
-A proportion is a mathematical statement asserting that two ratios or fractions are equal. Solving a proportion means finding the value of an unknown variable that satisfies this equivalence.
+Cross-multiplication is an algebraic method of multiplying terms diagonally across an equality, taking the numerator of one fraction and multiplying it by the denominator of the other.
 
 $$
-\frac{a}{b} = \frac{c}{d}, \quad b \neq 0, \quad d \neq 0
+\frac{a}{b} = \frac{c}{d} \iff a \cdot d = b \cdot c
+$$
+
+$$
+x = \frac{b \cdot c}{d} \quad \text{for} \quad \frac{x}{b} = \frac{c}{d}
 $$
 
 #### Terminology
 
 - **Extremes**: the outer terms of a proportion, $a$ and $d$;
 - **Means**: the inner terms of a proportion, $b$ and $c$;
-- **Unknown Term**: the variable whose value maintains the proportional equality.
+- **Unknown Term**: the variable whose value maintains the proportional equality $x$.
 
-#### Cross-Multiplication
+#### Fraction Comparison
 
-**Cross-Multiplication** is an algebraic technique of multiplying the numerator of one fraction by the denominator of the other.
-
-$$
-x = \frac{b \cdot c}{d} \quad \text{for} \quad \frac{x}{b} = \frac{c}{d}
-$$
-
-#### Properties
-
-- **Means-Extremes Property (Cross-Multiplication)**: the product of the extremes is always equal to the product of the means:
-
-$$
-\frac{a}{b} = \frac{c}{d} \iff a \cdot d = b \cdot c
-$$
-
-- **Fraction Comparison**: cross-multiplication can also determine which of two fractions is larger without finding a common denominator:
+Cross-multiplication can also determine which of two fractions is larger without finding a common denominator:
 
 $$
 \frac{a}{b} > \frac{c}{d} \iff a \cdot d > b \cdot c, \quad b > 0, \quad d > 0
-$$
-
-- **Reciprocal Property**: inverting both sides of a proportion preserves equality:
-
-$$
-\frac{a}{b} = \frac{c}{d} \iff \frac{b}{a} = \frac{d}{c}
 $$
 
 #### Examples
