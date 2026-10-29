@@ -82,8 +82,7 @@
   - Ratios
     - [[Ratio Notation]]
     - [[Equivalent Ratios]]
-  - Proportions
-    - [[Solving Proportions]]
+  - Solving Proportions
     - [[Cross Multiplication]]
   - Percentages
     - [[Percentage Concept]]
