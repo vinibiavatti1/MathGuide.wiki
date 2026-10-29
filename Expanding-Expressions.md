@@ -3,15 +3,7 @@
 Expanding an algebraic expression means removing parentheses or grouping symbols by applying the distributive property to convert a product of expressions into an expanded sum of terms. It is the exact inverse process of *factoring*.
 
 $$
-(x + 2) \cdot (x + 3)
-$$
-
-$$
-x^2 + 3x + 2x + 6
-$$
-
-$$
-x^2 + 5x + 6
+(x + 2) \cdot (x + 3) \implies x^2 + 3x + 2x + 6 \implies x^2 + 5x + 6
 $$
 
 #### Core Expansion Rules & Formulas
