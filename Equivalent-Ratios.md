@@ -8,34 +8,28 @@ $$
 
 #### Terminology
 
-- **Scaling Up**: multiplying both terms of a ratio by a common factor greater than 1;
-- **Scaling Down (Simplifying)**: dividing both terms of a ratio by a common factor to obtain smaller numbers;
-- **Simplest Form**: a ratio where both terms are coprime, satisfying $\gcd(a, b) = 1$.
+- **Scaling Up**: multiplying both terms of a ratio by a common factor greater than 1 to create larger equivalent numbers;
+- **Scaling Down (Simplifying)**: dividing both terms by a common factor to create smaller equivalent numbers;
+- **Simplest Form**: a ratio where the terms share no common positive divisors other than 1 (i.e., the greatest common divisor of the terms is 1).
 
 #### Properties
 
-- **Cross-Multiplication Equivalence**: two ratios $a : b$ and $c : d$ are equivalent if and only if $a \cdot d = b \cdot c$;
-- **Simplification via GCD**: dividing both terms of a ratio by their greatest common divisor reduces it directly to its simplest form:
-- **Equivalent Value**: scaling or simplifying a ratio preserves its fundamental mathematical relationship.
-
-#### Simplification via GCD
-
-Dividing both terms of a ratio by their greatest common divisor reduces it directly to its simplest form.
+- **Cross-Multiplication Equality**: Two ratios $a : b$ and $c : d$ are equivalent if and only if their cross-products are equal:
 
 $$
-a : b = \left(a \div \gcd(a, b)\right) : \left(b \div \gcd(a, b)\right)
+\frac{a}{b} = \frac{c}{d} \iff a \cdot d = b \cdot c
 $$
 
 #### Examples
 
-$$
-2 : 3 = 4 : 6 = 10 : 15
-$$
+The ratio $2 : 3$ is equivalent to $4 : 6$, $10 : 15$, and $200 : 300$:
 
 $$
-2 \cdot 6 = 12, \quad 3 \cdot 4 = 12 \implies 2 : 3 = 4 : 6
+2 : 3 = (2 \cdot 2) : (3 \cdot 2) = 4 : 6, \quad (2 \cdot 5) : (3 \cdot 5) = 10 : 15
 $$
 
+Verifying equivalence using cross-multiplication for $2 : 3$ and $4 : 6$:
+
 $$
-12 : 18 \implies (12 \div 6) : (18 \div 6) = 2 : 3
+2 \cdot 6 = 12 \quad \text{and} \quad 3 \cdot 4 = 12 \implies 12 = 12
 $$
